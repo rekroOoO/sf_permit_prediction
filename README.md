@@ -63,7 +63,7 @@ sf_permit_prediction/
 ### 1. Setup Environment
 ```bash
 # Clone the repository
-git clone https://github.com/YOUR_USERNAME/sf_permit_prediction.git
+git clone https://github.com/rekroOoO/sf_permit_prediction.git
 cd sf_permit_prediction
 
 # Install dependencies
@@ -113,6 +113,5 @@ This script will:
 
 ## 👤 Author
 
-**[Your Name]**
-* [LinkedIn Profile]
-* [Portfolio Link]
+**[Oleh Honcharenko]**
+* LinkedIn Profile(https://www.linkedin.com/in/oleh-honcharenko-1a921b2b3/)
