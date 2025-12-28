@@ -1,0 +1,7 @@
+echo "__pycache__/" >> .gitignore
+echo "data/*.csv" >> .gitignore
+echo "data/*.xlsx" >> .gitignore
+echo "catboost_info/" >> .gitignore
+echo ".ipynb_checkpoints/" >> .gitignore
+echo ".DS_Store" >> .gitignore
+echo ".env" >> .gitignore
